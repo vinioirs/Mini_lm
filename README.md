@@ -8,7 +8,7 @@ Este diretório contém os recursos necessários para treinar modelos MiniLM uti
 - **Arquivo:** `MiniLM_Colab_Trainer.ipynb`
 - **Arquitetura:** Transformer Clássico (FastMiniLM).
 - **Foco:** Estabilidade, compatibilidade total e validação garantida.
-- **Link:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/seu-usuario/seu-repo/blob/main/Colab_Training/MiniLM_Colab_Trainer.ipynb)
+- **Link:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vinioirs/MiniLM/blob/main/Colab_Training/MiniLM_Colab_Trainer.ipynb)
 
 ## 📄 Arquivos Auxiliares
 
